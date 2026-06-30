@@ -1,5 +1,5 @@
 import fs from 'fs';
-import yaml from 'js-yaml';
+import { load as loadYaml } from 'js-yaml';
 
 import Report from './src/report.js';
 import Provider from './src/provider.js';
@@ -26,7 +26,7 @@ for (let i in configPaths) {
         }
 
         try {
-            conf = yaml.load(fs.readFileSync(configPath, 'utf8'));
+            conf = loadYaml(fs.readFileSync(configPath, 'utf8'));
             break;
         } catch (e) {
             console.log(`Cannot load configuration: %s`, e);
