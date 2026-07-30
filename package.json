@@ -9,6 +9,7 @@
   "author": "Martin Veverka",
   "license": "MIT",
   "dependencies": {
+    "node": ">=18.0.0",
     "js-yaml": "^5.2.1",
     "pdfkit": "^0.19.1",
     "pdfkit-table": "^0.2.11"
