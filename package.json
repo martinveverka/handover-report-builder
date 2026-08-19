@@ -14,5 +14,8 @@
     "pdfkit": "^0.19.1",
     "pdfkit-table": "^0.2.11"
   },
-  "type": "module"
+  "type": "module",
+  "allowScripts": {
+    "node@26.7.0": true
+  }
 }
