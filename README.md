@@ -9,7 +9,7 @@ report according to predefined parameters.
 ## Requirements
 
 * Git
-* [Node.js](https://nodejs.org/en/download) 24+
+* [Node.js](https://nodejs.org/en/download) 24 or 26
 * npm
 
 ## Installation
